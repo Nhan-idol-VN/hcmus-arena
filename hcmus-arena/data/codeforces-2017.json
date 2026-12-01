@@ -1,0 +1,3078 @@
+{
+  "schema_version": "arena.cf-year.v2",
+  "year": 2017,
+  "dictionary_base_version": "1.1.0",
+  "catalog": {
+    "contests": [
+      {
+        "id": "cf:908",
+        "source": "cf",
+        "cf_contest_id": 908,
+        "name": "Good Bye 2017",
+        "kind": "CF",
+        "start_time": "2017-12-29T15:40:00+00:00",
+        "contest_year": 2017,
+        "duration_seconds": 9000,
+        "phase": "FINISHED",
+        "is_demo": false
+      }
+    ],
+    "problems": [
+      {
+        "id": "cf:908:A",
+        "contest_id": "cf:908",
+        "problem_index": "A",
+        "name": "New Year and Counting Cards",
+        "rating": 800,
+        "official_tags": [
+          "brute force",
+          "implementation"
+        ],
+        "solved_count": 16113,
+        "is_demo": false
+      },
+      {
+        "id": "cf:908:B",
+        "contest_id": "cf:908",
+        "problem_index": "B",
+        "name": "New Year and Buggy Bot",
+        "rating": 1200,
+        "official_tags": [
+          "brute force",
+          "implementation"
+        ],
+        "solved_count": 8141,
+        "is_demo": false
+      },
+      {
+        "id": "cf:908:C",
+        "contest_id": "cf:908",
+        "problem_index": "C",
+        "name": "New Year and Curling",
+        "rating": 1500,
+        "official_tags": [
+          "brute force",
+          "geometry",
+          "implementation",
+          "math"
+        ],
+        "solved_count": 7301,
+        "is_demo": false
+      },
+      {
+        "id": "cf:908:D",
+        "contest_id": "cf:908",
+        "problem_index": "D",
+        "name": "New Year and Arbitrary Arrangement",
+        "rating": 2200,
+        "official_tags": [
+          "dp",
+          "math",
+          "probabilities"
+        ],
+        "solved_count": 2851,
+        "is_demo": false
+      },
+      {
+        "id": "cf:908:E",
+        "contest_id": "cf:908",
+        "problem_index": "E",
+        "name": "New Year and Entity Enumeration",
+        "rating": 2500,
+        "official_tags": [
+          "bitmasks",
+          "combinatorics",
+          "dp",
+          "math"
+        ],
+        "solved_count": 880,
+        "is_demo": false
+      },
+      {
+        "id": "cf:908:F",
+        "contest_id": "cf:908",
+        "problem_index": "F",
+        "name": "New Year and Rainbow Roads",
+        "rating": 2400,
+        "official_tags": [
+          "graphs",
+          "greedy",
+          "implementation"
+        ],
+        "solved_count": 1691,
+        "is_demo": false
+      },
+      {
+        "id": "cf:908:G",
+        "contest_id": "cf:908",
+        "problem_index": "G",
+        "name": "New Year and Original Order",
+        "rating": 2800,
+        "official_tags": [
+          "dp",
+          "math"
+        ],
+        "solved_count": 1817,
+        "is_demo": false
+      },
+      {
+        "id": "cf:908:H",
+        "contest_id": "cf:908",
+        "problem_index": "H",
+        "name": "New Year and Boolean Bridges",
+        "rating": 3100,
+        "official_tags": [],
+        "solved_count": 671,
+        "is_demo": false
+      }
+    ],
+    "contest_problems": [
+      {
+        "contest_id": "cf:908",
+        "problem_index": "A",
+        "problem_id": "cf:908:A"
+      },
+      {
+        "contest_id": "cf:908",
+        "problem_index": "B",
+        "problem_id": "cf:908:B"
+      },
+      {
+        "contest_id": "cf:908",
+        "problem_index": "C",
+        "problem_id": "cf:908:C"
+      },
+      {
+        "contest_id": "cf:908",
+        "problem_index": "D",
+        "problem_id": "cf:908:D"
+      },
+      {
+        "contest_id": "cf:908",
+        "problem_index": "E",
+        "problem_id": "cf:908:E"
+      },
+      {
+        "contest_id": "cf:908",
+        "problem_index": "F",
+        "problem_id": "cf:908:F"
+      },
+      {
+        "contest_id": "cf:908",
+        "problem_index": "G",
+        "problem_id": "cf:908:G"
+      },
+      {
+        "contest_id": "cf:908",
+        "problem_index": "H",
+        "problem_id": "cf:908:H"
+      }
+    ]
+  },
+  "reviews": {
+    "cf:908:A": {
+      "status": "reviewed",
+      "sources": [
+        "https://codeforces.com/blog/entry/56713"
+      ],
+      "assignments": [
+        {
+          "tag_id": "implementation",
+          "role": "primary",
+          "method": "solution_review",
+          "source_url": "https://codeforces.com/blog/entry/56713",
+          "evidence_locator": "A. New Year and Counting Cards",
+          "reason": "Duyệt ký tự của các lá bài để đếm nguyên âm và chữ số lẻ, là hai trường hợp có thể làm mệnh đề sai."
+        }
+      ]
+    },
+    "cf:908:B": {
+      "status": "reviewed",
+      "sources": [
+        "https://codeforces.com/blog/entry/56713"
+      ],
+      "assignments": [
+        {
+          "tag_id": "brute_force",
+          "role": "primary",
+          "method": "solution_review",
+          "source_url": "https://codeforces.com/blog/entry/56713",
+          "evidence_locator": "B. New Year and Buggy Bot",
+          "reason": "Thử hết 24 hoán vị ánh xạ bốn chữ số sang bốn hướng."
+        },
+        {
+          "tag_id": "simulation",
+          "role": "supporting",
+          "method": "solution_review",
+          "source_url": "https://codeforces.com/blog/entry/56713",
+          "evidence_locator": "B. New Year and Buggy Bot",
+          "reason": "Mô phỏng chuỗi lệnh cho từng ánh xạ, dừng khi ra ngoài lưới, gặp vật cản hoặc tới đích."
+        }
+      ]
+    },
+    "cf:908:C": {
+      "status": "reviewed",
+      "sources": [
+        "https://codeforces.com/blog/entry/56713"
+      ],
+      "assignments": [
+        {
+          "tag_id": "simulation",
+          "role": "primary",
+          "method": "solution_review",
+          "source_url": "https://codeforces.com/blog/entry/56713",
+          "evidence_locator": "C. New Year and Curling",
+          "reason": "Đặt các đĩa theo thứ tự và chọn độ cao nhỏ nhất không giao với đĩa đã đặt."
+        },
+        {
+          "tag_id": "circle_circle_intersection",
+          "role": "supporting",
+          "method": "solution_review",
+          "source_url": "https://codeforces.com/blog/entry/56713",
+          "evidence_locator": "C. New Year and Curling",
+          "reason": "Từ khoảng cách ngang, dùng điều kiện tiếp xúc hai đường tròn để tính độ cao tối thiểu do mỗi đĩa trước đó áp đặt."
+        }
+      ]
+    },
+    "cf:908:D": {
+      "status": "reviewed",
+      "sources": [
+        "https://codeforces.com/blog/entry/56713"
+      ],
+      "assignments": [
+        {
+          "tag_id": "probability_dp",
+          "role": "primary",
+          "method": "solution_review",
+          "source_url": "https://codeforces.com/blog/entry/56713",
+          "evidence_locator": "D. New Year and Arbitrary Arrangement",
+          "reason": "Trạng thái giữ số chữ a và số cặp ab; kỳ vọng được cập nhật qua hai nhánh thêm a hoặc b, có trọng số theo xác suất."
+        }
+      ]
+    },
+    "cf:908:E": {
+      "status": "reviewed",
+      "sources": [
+        "https://codeforces.com/blog/entry/56713"
+      ],
+      "assignments": [
+        {
+          "tag_id": "combinatorics",
+          "role": "primary",
+          "method": "solution_review",
+          "source_url": "https://codeforces.com/blog/entry/56713",
+          "evidence_locator": "E. New Year and Entity Enumeration",
+          "reason": "Quy các tập hợp hợp lệ về phân hoạch vị trí bit rồi đếm cách phân hoạch trong từng nhóm có cùng mẫu xuất hiện."
+        },
+        {
+          "tag_id": "dynamic_programming",
+          "role": "supporting",
+          "method": "solution_review",
+          "source_url": "https://codeforces.com/blog/entry/56713",
+          "evidence_locator": "E. New Year and Entity Enumeration",
+          "reason": "Dùng truy hồi số Bell làm bảng đếm cho từng kích thước nhóm."
+        }
+      ]
+    },
+    "cf:908:F": {
+      "status": "reviewed",
+      "sources": [
+        "https://codeforces.com/blog/entry/56713"
+      ],
+      "assignments": [
+        {
+          "tag_id": "casework",
+          "role": "primary",
+          "method": "solution_review",
+          "source_url": "https://codeforces.com/blog/entry/56713",
+          "evidence_locator": "F. New Year and Rainbow Roads",
+          "reason": "Chia dãy điểm tại các điểm xanh lá rồi so sánh hai cách kết nối đỏ và xanh dương trong mỗi khoảng."
+        }
+      ]
+    },
+    "cf:908:G": {
+      "status": "reviewed",
+      "sources": [
+        "https://codeforces.com/blog/entry/56713"
+      ],
+      "assignments": [
+        {
+          "tag_id": "digit_dp",
+          "role": "primary",
+          "method": "solution_review",
+          "source_url": "https://codeforces.com/blog/entry/56713",
+          "evidence_locator": "G. New Year and Original Order",
+          "reason": "Với một ngưỡng chữ số, đếm theo vị trí đang xét, số lần còn cần đạt ngưỡng và cờ giới hạn theo cận trên."
+        }
+      ]
+    },
+    "cf:908:H": {
+      "status": "reviewed",
+      "sources": [
+        "https://codeforces.com/blog/entry/56713"
+      ],
+      "assignments": [
+        {
+          "tag_id": "fwht",
+          "role": "primary",
+          "method": "solution_review",
+          "source_url": "https://codeforces.com/blog/entry/56713",
+          "evidence_locator": "H. New Year and Boolean Bridges",
+          "reason": "Đếm cách phủ các tập đỉnh bằng clique qua phép chập XOR dùng biến đổi Walsh–Hadamard."
+        },
+        {
+          "tag_id": "bitmask",
+          "role": "supporting",
+          "method": "solution_review",
+          "source_url": "https://codeforces.com/blog/entry/56713",
+          "evidence_locator": "H. New Year and Boolean Bridges",
+          "reason": "Biểu diễn mỗi tập đỉnh bằng bitmask và đánh dấu trước những tập tạo thành clique."
+        },
+        {
+          "tag_id": "connected_components",
+          "role": "supporting",
+          "method": "solution_review",
+          "source_url": "https://codeforces.com/blog/entry/56713",
+          "evidence_locator": "H. New Year and Boolean Bridges",
+          "reason": "Gộp các thành phần theo cạnh AND và loại trường hợp có cạnh XOR nằm trong cùng thành phần."
+        }
+      ]
+    }
+  },
+  "dictionary_additions": {
+    "groups": [],
+    "tags": [],
+    "sources": {}
+  },
+  "alias_evidence": [],
+  "skipped": [
+    {
+      "problem_id": "cf:911:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:911:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:911:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:911:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:911:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:911:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:911:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:910:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:910:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:910:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:909:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:909:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:909:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:909:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:909:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:909:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:907:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:907:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:906:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:906:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:906:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:906:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:906:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:903:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:903:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:903:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:903:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:903:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:903:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:903:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:902:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:902:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:901:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:901:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:901:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:901:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:901:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:900:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:900:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:900:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:900:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:900:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:899:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:899:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:899:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:899:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:899:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:899:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:898:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:898:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:898:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:898:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:898:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:898:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:897:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:897:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:896:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:896:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:896:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:896:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:896:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:895:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:895:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:895:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:895:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:895:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:894:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:894:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:894:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:894:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:894:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:893:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:893:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:893:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:893:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:893:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:893:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:892:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:892:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:891:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:891:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:891:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:891:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:891:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:889:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:888:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:888:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:888:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:888:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:888:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:888:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:888:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:887:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:887:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:887:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:887:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:887:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:887:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:886:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:886:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:886:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:886:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:886:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:886:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:884:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:884:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:884:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:884:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:884:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:884:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:883:M",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:883:L",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:883:K",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:883:J",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:883:I",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:883:H",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:883:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:883:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:883:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:883:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:883:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:883:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:883:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:879:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:879:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:878:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:878:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:878:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:878:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:878:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:877:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:877:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:877:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:877:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:877:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:877:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:876:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:876:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:875:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:875:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:875:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:875:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:875:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:875:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:873:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:873:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:873:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:873:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:873:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:873:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:871:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:870:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:870:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:870:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:870:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:870:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:870:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:869:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:869:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:869:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:869:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:869:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:868:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:868:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:868:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:868:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:868:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:868:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:868:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:867:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:865:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:865:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:865:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:865:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:865:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:865:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:865:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:864:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:864:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:864:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:864:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:864:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:864:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:863:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:863:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:863:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:863:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:863:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:863:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:863:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:862:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:862:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:862:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:862:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:862:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:862:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:860:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:859:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:859:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:859:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:859:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:859:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:859:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:859:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:858:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:858:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:858:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:858:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:858:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:858:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:856:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:856:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:856:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:856:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:856:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:856:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:855:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:855:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:855:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:855:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:855:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:855:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:855:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:854:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:854:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:853:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:853:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:853:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:853:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:853:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:852:I",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:852:H",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:852:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:852:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:852:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:852:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:852:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:852:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:852:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:851:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:851:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:850:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:850:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:850:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:850:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:850:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:850:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:849:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:849:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:848:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:848:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:848:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:848:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:848:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:847:M",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:847:L",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:847:K",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:847:J",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:847:I",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:847:H",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:847:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:847:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:847:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:847:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:847:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:847:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:847:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:846:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:846:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:846:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:846:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:846:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:846:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:845:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:845:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:845:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:845:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:845:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:845:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:845:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:844:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:844:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:843:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:843:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:843:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:843:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:843:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:842:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:842:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:842:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:842:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:842:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:841:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:841:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:840:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:840:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:840:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:840:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:840:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:839:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:839:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:839:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:839:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:839:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:838:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:838:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:838:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:838:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:838:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:838:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:837:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:837:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:837:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:837:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:837:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:837:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:837:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:835:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:835:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:835:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:835:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:835:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:835:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:834:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:834:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:833:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:833:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:833:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:833:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:833:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:832:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:832:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:832:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:832:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:832:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:831:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:831:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:831:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:830:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:830:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:830:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:830:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:830:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:828:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:828:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:827:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:827:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:827:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:827:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:827:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:827:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:825:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:825:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:825:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:825:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:825:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:825:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:825:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:822:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:822:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:822:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:822:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:822:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:822:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:821:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:821:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:821:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:821:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:821:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:820:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:820:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:820:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:819:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:819:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:819:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:819:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:818:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:818:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:818:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:818:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:818:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:818:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:818:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:817:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:817:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:817:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:817:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:817:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:817:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:816:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:816:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:815:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:815:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:815:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:815:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:815:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:814:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:814:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:814:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:814:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:814:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:813:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:813:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:813:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:813:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:813:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:813:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:812:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:812:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:812:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:812:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:812:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:811:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:811:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:811:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:811:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:811:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:810:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:810:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:809:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:809:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:809:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:809:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:809:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:808:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:808:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:808:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:808:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:808:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:808:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:808:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:807:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:807:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:805:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:805:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:804:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:804:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:804:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:804:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:804:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:804:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:803:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:803:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:803:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:803:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:803:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:803:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:803:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:802:M3",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:802:M2",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:802:M1",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:802:J3",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:802:J2",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:802:J1",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:802:G3",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:802:G2",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:802:G1",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:802:D3",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:802:D2",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:802:D1",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:802:A3",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:802:A2",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:802:A1",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:801:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:801:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:799:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:799:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:799:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:799:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:799:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:799:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:799:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:798:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:798:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:798:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:798:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:798:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:797:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:797:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:797:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:797:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:797:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:797:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:796:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:796:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:796:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:796:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:796:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:796:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:794:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:794:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:794:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:794:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:794:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:794:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:794:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:793:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:793:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:793:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:793:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:793:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:793:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:793:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:792:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:792:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:792:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:792:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:792:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:792:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:791:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:789:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:789:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:788:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:788:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:788:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:788:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:788:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:787:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:787:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:786:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:786:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:786:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:786:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:786:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:785:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:785:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:785:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:785:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:785:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:784:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:784:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:784:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:784:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:784:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:784:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:784:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:780:H",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:780:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:780:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:780:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:780:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:780:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:780:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:780:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:779:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:779:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:779:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:778:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:778:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:778:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:778:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:778:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:777:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:777:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:777:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:777:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:777:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:776:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:776:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:776:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:776:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:776:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:776:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:776:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:775:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:774:L",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:774:K",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:774:J",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:774:I",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:774:H",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:774:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:774:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:774:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:774:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:774:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:774:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:774:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:773:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:773:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:773:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:773:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:773:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:773:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:772:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:772:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:772:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:772:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:772:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:771:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:771:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:771:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:771:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:771:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:771:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:770:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:770:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:770:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:770:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:769:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:769:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:769:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:769:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:768:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:768:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:768:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:768:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:768:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:768:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:768:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:767:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:767:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:767:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:767:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:767:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:766:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:766:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:766:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:766:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:766:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:765:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:765:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:765:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:765:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:765:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:765:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:765:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:764:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:764:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:763:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:763:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:763:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:763:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:763:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:762:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:762:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:762:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:762:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:762:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:762:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:761:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:761:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:761:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:761:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:761:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:761:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:760:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:760:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:758:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:758:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:758:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:758:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:758:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:758:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:757:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:757:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:757:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:757:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:757:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:757:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:757:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:756:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:756:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:756:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:756:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:756:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:756:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:755:G",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:755:F",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:755:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:755:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:755:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:755:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:755:A",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:754:E",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:754:D",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:754:C",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:754:B",
+      "reason": "not_reviewed"
+    },
+    {
+      "problem_id": "cf:754:A",
+      "reason": "not_reviewed"
+    }
+  ],
+  "provenance": {
+    "year_basis": "UTC",
+    "sources": [
+      "https://codeforces.com/api/contest.list?gym=false",
+      "https://codeforces.com/api/problemset.problems"
+    ]
+  },
+  "report": {
+    "status": "partial",
+    "notes": [
+      "One contest reviewed. Counts of unreviewed problems are from problemset.problems and exclude contest-only slots."
+    ],
+    "api_contests": 151,
+    "api_problems": 686,
+    "reviewed_problems": 8
+  }
+}

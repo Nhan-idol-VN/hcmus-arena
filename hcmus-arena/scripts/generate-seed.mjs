@@ -1,0 +1,15 @@
+import {writeFileSync} from 'node:fs';
+import {CONTESTS,PROBLEMS,TEAM,MEMBERS} from '../public/data.js';
+const q=x=>x===null?'null':typeof x==='number'?String(x):"'"+String(x).replaceAll("'","''")+"'";
+const arr=a=>'array['+a.map(q).join(',')+']::text[]';
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const team='00000000-0000-4000-8000-000000000001';
+let sql='-- Team roster only. Import real catalog with export-cf2025-sql.mjs.\nbegin;\n';
+sql+=`insert into public.teams(id,name) values (${q(team)},${q(TEAM)}) on conflict(id) do nothing;\n`;
+MEMBERS.forEach((m,i)=>sql+=`insert into public.team_members(id,team_id,display_name,member_order,role) values (${q('00000000-0000-4000-8000-00000000000'+(i+2))},${q(team)},${q(m.name)},${i+1},${q(i===0?'owner':'member')}) on conflict(id) do nothing;\n`);
+CONTESTS.forEach(c=>sql+=`insert into public.contests(id,source,cf_contest_id,name,kind,contest_year,duration_seconds,is_demo) values (${q('cf:'+c.id)},'cf',${c.id},${q(c.name)},${q(c.kind)},${c.year},${c.duration*60},true) on conflict(id) do nothing;\n`);
+PROBLEMS.forEach(p=>sql+=`insert into public.problems(id,contest_id,problem_index,name,rating,official_tags,is_demo) values (${q(p.id)},${q('cf:'+p.contestId)},${q(p.index)},${q(p.name)},${q(p.rating)},${arr(p.officialTags)},true) on conflict(id) do nothing;\n`);
+[...new Set(PROBLEMS.flatMap(p=>p.customTags))].sort().forEach(t=>sql+=`insert into public.tags(slug,label) values (${q(slug(t))},${q(t)}) on conflict(slug) do nothing;\n`);
+PROBLEMS.forEach(p=>p.customTags.forEach(t=>sql+=`insert into public.problem_tags(problem_id,tag_id,source,review_status) select ${q(p.id)},id,'seed','approved' from public.tags where slug=${q(slug(t))} and exists(select 1 from public.problems where id=${q(p.id)} and is_demo) on conflict do nothing;\n`));
+sql+='commit;\n';
+writeFileSync(new URL('../supabase/seed.sql',import.meta.url),sql);

@@ -1,0 +1,9 @@
+.env*
+!.env.example
+.local-backups/
+.vercel/
+node_modules/
+dist/
+__pycache__/
+/codeforces-*.json
+/hcmus-arena/deliverables/codeforces-solutions/

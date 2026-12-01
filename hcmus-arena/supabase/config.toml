@@ -1,0 +1,8 @@
+project_id = "hcmus-arena"
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+
+[auth]
+enable_signup = false

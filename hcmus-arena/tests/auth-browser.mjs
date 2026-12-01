@@ -1,0 +1,65 @@
+import assert from 'node:assert/strict';
+import {chromium} from 'playwright-core';
+import {CONTESTS,PROBLEMS} from './fixtures/data.js';
+
+const url=process.env.ARENA_TEST_URL||'http://127.0.0.1:4181';
+const origin='https://persistent-auth-test.supabase.co',authKey='arena.auth.'+origin;
+const config={mode:'live',supabaseUrl:origin,supabasePublishableKey:'sb_publishable_test'};
+const ids=[2,3,4].map(n=>'00000000-0000-4000-8000-00000000000'+n);
+const snapshot={members:ids.map((id,i)=>({id,member_order:i+1,team_id:'team',tracking_started_at:'2026-01-01T00:00:00Z'})),events:[],solves:[],notifications:[],bookmarks:[],sessions:[]};
+const browser=await chromium.launch({channel:'chromium'});
+try{
+ const context=await browser.newContext({reducedMotion:'reduce'});
+ let passwords=0,refreshes=0;
+ const errors=[];
+ context.on('page',page=>page.on('pageerror',error=>errors.push(error.message)));
+ await context.route('**/config.js',r=>r.fulfill({contentType:'text/javascript',body:'export const CONFIG='+JSON.stringify(config)}));
+ await context.route(origin+'/**',async route=>{
+  const req=route.request(),path=new URL(req.url()).pathname;
+  let json;
+  if(path==='/auth/v1/token'){
+   const refresh=new URL(req.url()).searchParams.get('grant_type')==='refresh_token';
+   if(refresh)refreshes++;else passwords++;
+   json={access_token:refresh?'renewed-jwt':'initial-jwt',refresh_token:refresh?'rotated-refresh':'initial-refresh',expires_in:3600,user:{id:'first-user'}};
+  }else if(path==='/auth/v1/logout')json={};
+  else if(path.endsWith('/catalog_contests'))json=CONTESTS.map(c=>({...c,duration_minutes:c.duration,source:'cf'}));
+  else if(path.endsWith('/catalog_problems'))json=PROBLEMS.map(p=>({...p,contest_id:p.contestId,official_tags:p.officialTags,custom_tags:p.customTags}));
+  else if(path.endsWith('/open_workspace'))json=ids[0];
+  else if(path.endsWith('/workspace_snapshot'))json=snapshot;
+  else if(path.endsWith('/accepted_history'))json={rows:[],has_more:false};
+  else if(path.endsWith('/expire_workspace_sessions')||path.endsWith('/training_status'))json=null;
+  else throw Error('Unexpected route '+path);
+  await route.fulfill({json});
+ });
+ await context.route('**/api/check-ac',r=>r.fulfill({json:{status:'synced'}}));
+ const first=await context.newPage();
+ await first.goto(url);
+ await first.getByLabel('Username',{exact:true}).fill('member');
+ await first.getByLabel('Password',{exact:true}).fill('example-test-password');
+ await first.getByRole('button',{name:'Sign in',exact:true}).click();
+ await first.getByRole('button',{name:'Pick random problem',exact:true}).waitFor();
+ const saved=await first.evaluate(key=>({local:localStorage.getItem(key),tab:sessionStorage.getItem(key)}),authKey);
+ assert.ok(saved.local);assert.equal(saved.tab,null);assert.ok(!saved.local.includes('example-test-password'));
+ await first.close();
+ const reopened=await context.newPage();
+ await reopened.goto(url);
+ await reopened.getByRole('button',{name:'Pick random problem',exact:true}).waitFor();
+ assert.equal(passwords,1);
+ const second=await context.newPage();
+ await second.goto(url);
+ await second.getByRole('button',{name:'Pick random problem',exact:true}).waitFor();
+ await reopened.evaluate(key=>{const s=JSON.parse(localStorage.getItem(key));s.expires=0;localStorage.setItem(key,JSON.stringify(s));},authKey);
+ await Promise.all([reopened,second].map(page=>page.evaluate(async()=>{const {client}=await import('/workspace.js');await client.rpc('workspace_snapshot');})));
+ assert.equal(refreshes,1);
+ await reopened.getByRole('button',{name:'Sign out',exact:true}).waitFor();
+ await second.getByRole('button',{name:'Sign out',exact:true}).click();
+ for(const page of [reopened,second])await page.getByRole('heading',{name:'Team sign-in',exact:true}).waitFor();
+ assert.equal(await reopened.evaluate(key=>localStorage.getItem(key),authKey),null);
+ await reopened.evaluate(({key,session})=>sessionStorage.setItem(key,session),{key:authKey,session:saved.local});
+ await reopened.reload();
+ await reopened.getByRole('heading',{name:'Team sign-in',exact:true}).waitFor();
+ assert.equal(await reopened.evaluate(key=>localStorage.getItem(key),authKey),null);
+ assert.deepEqual(errors,[]);
+ console.log('Persistent browser login passed: tab reopen, shared refresh, cross-tab logout and no legacy-session resurrection.');
+ await context.close();
+}finally{await browser.close();}

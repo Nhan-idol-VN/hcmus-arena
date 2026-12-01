@@ -1,0 +1,3304 @@
+{
+  "912": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/56836",
+        "label": "Announcement (ru)"
+      },
+      {
+        "url": "/blog/entry/56920",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "913": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/56954",
+        "label": "Hello 2018"
+      },
+      {
+        "url": "/blog/entry/56992",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "914": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/57208",
+        "label": "Announcement (en)"
+      },
+      {
+        "url": "/blog/entry/57250",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "915": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/57062",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/57123",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "916": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/57192",
+        "label": "Announcement (en)"
+      },
+      {
+        "url": "/blog/entry/57223",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "917": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/57360",
+        "label": "Codeforces Round #459 (en)"
+      },
+      {
+        "url": "/blog/entry/57420",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "918": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/57360",
+        "label": "Codeforces Round #459 (en)"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/57420",
+        "label": "E (en)"
+      }
+    ]
+  },
+  "919": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/57402",
+        "label": "Announcement (en)"
+      },
+      {
+        "url": "/blog/entry/57462",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "920": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/57478",
+        "label": "Announcement"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/57516",
+        "label": "T (en)"
+      }
+    ]
+  },
+  "921": {
+    "slots": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/57447",
+        "label": "AIM Tech Mini Marathon 1 (ru)"
+      }
+    ]
+  },
+  "922": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/57538",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/57605",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "923": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58235",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/58286",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "924": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58530",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/58544",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "925": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/59151",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/59173",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "926": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58394",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/58424",
+        "label": "Tutorial (ru)"
+      }
+    ]
+  },
+  "927": {
+    "slots": [
+      "A"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58986",
+        "label": "Announcement"
+      }
+    ]
+  },
+  "928": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "materials": [
+      {
+        "url": "https://codeforces.com/blog/entry/57990",
+        "label": "A (ru)"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/58049",
+        "label": "T (en)"
+      }
+    ]
+  },
+  "929": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58223",
+        "label": "Tutorial (ru)"
+      }
+    ]
+  },
+  "930": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58153",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/58177",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "931": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58153",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/58177",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "932": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/57761",
+        "label": "Announcement (en)"
+      },
+      {
+        "url": "/blog/entry/57796",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "933": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/57721",
+        "label": "Codeforces Round #462 (en)"
+      },
+      {
+        "url": "/blog/entry/57763",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "934": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/57721",
+        "label": "Codeforces Round #462 (en)"
+      },
+      {
+        "url": "/blog/entry/57763",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "935": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/57702",
+        "label": "Announcement (en)"
+      },
+      {
+        "url": "/blog/entry/57889",
+        "label": "editorial (en)"
+      }
+    ]
+  },
+  "936": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58017",
+        "label": "Codeforces Round #467"
+      },
+      {
+        "url": "/blog/entry/58056",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "937": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58017",
+        "label": "Codeforces Round #467"
+      },
+      {
+        "url": "/blog/entry/58056",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "938": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/57783",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/57840",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "939": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/57819",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/57892",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "940": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/57981",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/58033",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "944": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58153",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/58177",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "946": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58155",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/58210",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "947": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58235",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/58286",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "948": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58235",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/58286",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "949": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58229",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/58291",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "950": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58229",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/58291",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "951": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "https://codeforces.com/blog/entry/61156",
+        "label": "A (en)"
+      }
+    ]
+  },
+  "952": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58617",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/58681",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "953": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58394",
+        "label": "Announcement"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/58424",
+        "label": "T (ru)"
+      }
+    ]
+  },
+  "954": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58482",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/58519",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "955": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58515",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/58547",
+        "label": "Editorial"
+      }
+    ]
+  },
+  "956": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58530",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/58544",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "957": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58530",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/58544",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "958": {
+    "slots": [
+      "A1",
+      "A2",
+      "A3",
+      "B1",
+      "B2",
+      "C1",
+      "C2",
+      "C3",
+      "D1",
+      "D2",
+      "E1",
+      "E2",
+      "E3",
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "materials": [
+      {
+        "url": "https://codeforces.com/blog/entry/58888",
+        "label": "a (en)"
+      },
+      {
+        "url": "//assets.codeforces.com/files/helvetic/helvetic-coding-contest-2018-editorial.pdf",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "959": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58682",
+        "label": "Announcement (en)"
+      },
+      {
+        "url": "/blog/entry/58712",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "960": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "materials": [
+      {
+        "url": "https://codeforces.com/blog/entry/58754",
+        "label": "A (en)"
+      },
+      {
+        "url": "/blog/entry/58802",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "961": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58707",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/58743",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "962": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58845",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/58869",
+        "label": "Разбор задач"
+      }
+    ]
+  },
+  "963": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58959",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/58991",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "964": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/58959",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/58991",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "965": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/59088",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/59105",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "966": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/59151",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/59173",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "967": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/59151",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/59173",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "975": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/59186",
+        "label": "Announcement (en)"
+      },
+      {
+        "url": "/blog/entry/59202",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "976": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/59163",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/59195",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "977": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/59281",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "978": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "https://codeforces.com/blog/entry/59407",
+        "label": "A (en)"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/59430",
+        "label": "T (en)"
+      }
+    ]
+  },
+  "979": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/59431",
+        "label": "Announcement (en)"
+      },
+      {
+        "url": "/blog/entry/59462",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "980": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/59322",
+        "label": "Announcement (en)"
+      },
+      {
+        "url": "/blog/entry/59350",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "981": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/59657",
+        "label": "Announcement"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/59713",
+        "label": "Tutorial #1 (ru)"
+      },
+      {
+        "url": "/blog/entry/59713",
+        "label": "Tutorial #2 (en)"
+      },
+      {
+        "url": "/blog/entry/59713",
+        "label": "Tutorial #3 (ru)"
+      }
+    ]
+  },
+  "982": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/59502",
+        "label": "Announcement (ru)"
+      },
+      {
+        "url": "/blog/entry/59551",
+        "label": "Tutorial #1 (ru)"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/59551",
+        "label": "Editorial (en)"
+      }
+    ]
+  },
+  "983": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/59457",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/59484",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "984": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/59457",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/59484",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "985": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/59587",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/59623",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "986": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/59720",
+        "label": "Announcement (en)"
+      },
+      {
+        "url": "/blog/entry/59758",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "987": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "https://codeforces.com/blog/entry/59720",
+        "label": "A (en)"
+      },
+      {
+        "url": "/blog/entry/59758",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "988": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/59770",
+        "label": "Announcement (ru)"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/59810",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "989": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/59942",
+        "label": "Announcement (en)"
+      },
+      {
+        "url": "/blog/entry/59968",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "990": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "https://codeforces.com/blog/entry/59919",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/59962",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "991": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/60139",
+        "label": "Announcement"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/60181",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "992": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/60050",
+        "label": "Announcement"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/60083",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "993": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/59992",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/60047",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "994": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/59992",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/60047",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "995": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/60092",
+        "label": "Announcement (en)"
+      },
+      {
+        "url": "/blog/entry/60217",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "996": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/60092",
+        "label": "Announcement (en)"
+      },
+      {
+        "url": "/blog/entry/60217",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "997": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/60329",
+        "label": "Codeforces Round #493"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/60357",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "998": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/60329",
+        "label": "Codeforces Round #493"
+      },
+      {
+        "url": "/blog/entry/60357",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "999": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/60096",
+        "label": "Announcement (ru)"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/60138",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1000": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "https://codeforces.com/blog/entry/60236",
+        "label": "Announcement"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/60288",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "1001": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "materials": [
+      {
+        "url": "https://codeforces.com/blog/entry/60209",
+        "label": "Contest Anouncement (en)"
+      },
+      {
+        "url": "https://assets.codeforces.com/rounds/997-998/warmup-editorial.pdf",
+        "label": "Full editorial (en)"
+      }
+    ]
+  },
+  "1002": {
+    "slots": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "C1",
+      "C2",
+      "D1",
+      "D2",
+      "D3",
+      "E1",
+      "E2"
+    ],
+    "materials": [
+      {
+        "url": "https://codeforces.com/blog/entry/60439",
+        "label": "2nd announcement (en)"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/60209",
+        "label": "1st announcement (en)"
+      },
+      {
+        "url": "https://assets.codeforces.com/rounds/997-998/main-contest-editorial.pdf",
+        "label": "Editorial (en)"
+      }
+    ]
+  },
+  "1003": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/60377",
+        "label": "Announcement"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/60417",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1004": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/60409",
+        "label": "Announcement"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/60443",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "1005": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E1",
+      "E2",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/60511",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1006": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "https://codeforces.com/blog/entry/60607",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/60672",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1007": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/60503",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/60572",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "1008": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/60503",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/60572",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "1009": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/60563",
+        "label": "Announcement"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/60630",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "1010": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/60806",
+        "label": "Announcement"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/60851",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "1011": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/60806",
+        "label": "Announcement"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/60851",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "1012": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "https://codeforces.com/blog/entry/60861",
+        "label": "Announcement"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/60920",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1013": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/60920",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "1014": {
+    "slots": [
+      "A2"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/60727",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/60936",
+        "label": "Discussion"
+      }
+    ]
+  },
+  "1015": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E1",
+      "E2",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/60918",
+        "label": "Announcement"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/60949",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1016": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "https://codeforces.com/blog/entry/60980",
+        "label": "Announcement"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/61015",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1017": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "materials": [
+      {
+        "url": "https://codeforces.com/blog/entry/61061",
+        "label": "announcement (en)"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/61081",
+        "label": "Разбор (англ.) (en)"
+      }
+    ]
+  },
+  "1019": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/61087",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/61161",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1020": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/61087",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/61161",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1023": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/61254",
+        "label": "Codeforces Round #504"
+      },
+      {
+        "url": "/blog/entry/61356",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1025": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "https://codeforces.com/blog/entry/61297",
+        "label": "A (en)"
+      },
+      {
+        "url": "/blog/entry/61323",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1027": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/61270",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/61311",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1028": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "materials": [
+      {
+        "url": "https://codeforces.com/blog/entry/61450",
+        "label": "Анонс"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/61493",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "1029": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "https://codeforces.com/blog/entry/61399",
+        "label": "Announcement"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/61439",
+        "label": "Tutorial #1 (ru)"
+      },
+      {
+        "url": "/blog/entry/61439",
+        "label": "Tutorial #2 (en)"
+      }
+    ]
+  },
+  "1030": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/61992",
+        "label": "Announcement (ru)"
+      },
+      {
+        "url": "/blog/entry/62013",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1031": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/62594",
+        "label": "Announcement"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/62612",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1032": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/63267",
+        "label": "Announcement"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/63324",
+        "label": "Tutorial #1 (ru)"
+      },
+      {
+        "url": "/blog/entry/63324",
+        "label": "Tutorial #2 (en)"
+      }
+    ]
+  },
+  "1033": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "https://codeforces.com/blog/entry/62218",
+        "label": "Announcement (en)"
+      },
+      {
+        "url": "/blog/entry/62287",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "1034": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/61943",
+        "label": "Codeforces Round #511 (en)"
+      },
+      {
+        "url": "/blog/entry/61993",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "1036": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "https://codeforces.com/blog/entry/61683",
+        "label": "Announcement"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/61727",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1037": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/61570",
+        "label": "Announcement (en)"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/61606",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "1038": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/61659",
+        "label": "Announcement (en)"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/61692",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "1039": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/61638",
+        "label": "Announcement"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/61668",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "1040": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/61638",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/61668",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "1041": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/61811",
+        "label": "Announcement"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/61876",
+        "label": "Tutorial #1 (en)"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/61876",
+        "label": "Tutorial #2 (ru)"
+      },
+      {
+        "url": "/blog/entry/61876",
+        "label": "Tutorial #3 (en)"
+      },
+      {
+        "url": "/blog/entry/61876",
+        "label": "Tutorial #4 (ru)"
+      }
+    ]
+  },
+  "1042": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/61877",
+        "label": "Announcement (ru)"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/61891",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1043": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/62750",
+        "label": "Announcement #1 (ru)"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/62750",
+        "label": "Announcement (en)"
+      },
+      {
+        "url": "/blog/entry/62797",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "1044": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "https://codeforces.com/lyft2018",
+        "label": "A (en)"
+      },
+      {
+        "url": "/blog/entry/62985",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "1045": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/61905",
+        "label": "Announcement (en)"
+      },
+      {
+        "url": "//bubblecup.org/Content/Media/Booklet2018.pdf",
+        "label": "Tutorial (PDF) (en)"
+      }
+    ]
+  },
+  "1046": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/61905",
+        "label": "Announcement (en)"
+      },
+      {
+        "url": "https://bubblecup.org/Content/Media/Booklet2018.pdf",
+        "label": "E (en)"
+      }
+    ]
+  },
+  "1047": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/61943",
+        "label": "Codeforces Round #511 (en)"
+      },
+      {
+        "url": "/blog/entry/61993",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "1048": {
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "1049": {
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "1050": {
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "1051": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/61933",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/61969",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1052": {
+    "slots": [
+      "C"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/61942",
+        "label": "Announcement"
+      }
+    ]
+  },
+  "1053": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/61992",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/62013",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1054": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/62527",
+        "label": "Mail.Ru Cup 2018 Round 1"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/62563",
+        "label": "Editorial (en)"
+      }
+    ]
+  },
+  "1055": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/63081",
+        "label": "Mail.Ru Cup 2018 Round 2"
+      },
+      {
+        "url": "/blog/entry/63099",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1056": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/63426",
+        "label": "Mail.Ru Cup 2018 Round 3"
+      },
+      {
+        "url": "/blog/entry/63461",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1057": {
+    "slots": [
+      "A",
+      "B",
+      "C"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/62355",
+        "label": "Announcement"
+      }
+    ]
+  },
+  "1058": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/61992",
+        "label": "Announcement"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/62013",
+        "label": "Tutorial #1 (en)"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/62013",
+        "label": "Tutorial #2 (ru)"
+      },
+      {
+        "url": "/blog/entry/62013",
+        "label": "Tutorial #3 (en)"
+      },
+      {
+        "url": "/blog/entry/62013",
+        "label": "Tutorial #4 (ru)"
+      }
+    ]
+  },
+  "1059": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/62212",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/62238",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1060": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/62199",
+        "label": "Announcement (en)"
+      },
+      {
+        "url": "/blog/entry/113725",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "1061": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/63352",
+        "label": "Announcement (en)"
+      },
+      {
+        "url": "/blog/entry/63384",
+        "label": "Tutorial (en) (en)"
+      }
+    ]
+  },
+  "1062": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "https://codeforces.com/blog/entry/63136",
+        "label": "Announcement (en)"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/63199",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "1063": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/62440",
+        "label": "Announcement"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/62455",
+        "label": "Editorial (en)"
+      }
+    ]
+  },
+  "1064": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/62440",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/62455",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1065": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/62341",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/62411",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1066": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/62419",
+        "label": "Tutorial"
+      }
+    ]
+  },
+  "1067": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "https://codeforces.com/blog/entry/62614",
+        "label": "Announcement (en)"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/62688",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "1068": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "https://codeforces.com/blog/entry/62614",
+        "label": "A (en)"
+      },
+      {
+        "url": "https://codeforces.com/blog/entry/62688",
+        "label": "E (en)"
+      }
+    ]
+  },
+  "1070": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/62570",
+        "label": "Announcement"
+      },
+      {
+        "url": "/blog/entry/105126",
+        "label": "Tutorial (en)"
+      }
+    ]
+  },
+  "1071": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/62594",
+        "label": "Announcement (ru)"
+      },
+      {
+        "url": "/blog/entry/62612",
+        "label": "Tutorial (ru)"
+      }
+    ]
+  },
+  "1072": {
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "materials": [
+      {
+        "url": "/blog/entry/62594",
+        "label": "Announcement (ru)"
+      },
+      {
+        "url": "/blog/entry/62612",
+        "label": "Tutorial (ru)"
+      }
+    ]
+  },
+  "1073": {
+    "error": "HTTP Error 403: Forbidden",
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "source": "https://codeforces.com/contest/1073",
+    "materials": [
+      {
+        "url": "/blog/entry/62742",
+        "label": "Editorial"
+      }
+    ]
+  },
+  "1074": {
+    "error": "HTTP Error 403: Forbidden",
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "source": "https://codeforces.com/contest/1074",
+    "materials": [
+      {
+        "url": "/blog/entry/62985",
+        "label": "Editorial"
+      }
+    ]
+  },
+  "1075": {
+    "error": "HTTP Error 403: Forbidden",
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "source": "https://codeforces.com/contest/1075",
+    "materials": [
+      {
+        "url": "/blog/entry/62985",
+        "label": "Editorial"
+      }
+    ]
+  },
+  "1076": {
+    "error": "HTTP Error 403: Forbidden",
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "source": "https://codeforces.com/contest/1076",
+    "materials": [
+      {
+        "url": "/blog/entry/63151",
+        "label": "Editorial"
+      }
+    ]
+  },
+  "1077": {
+    "error": "HTTP Error 403: Forbidden",
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F1",
+      "F2"
+    ],
+    "source": "https://codeforces.com/contest/1077",
+    "materials": [
+      {
+        "url": "/blog/entry/63274",
+        "label": "Editorial"
+      }
+    ]
+  },
+  "1078": {
+    "error": "HTTP Error 403: Forbidden",
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "source": "https://codeforces.com/contest/1078",
+    "materials": [
+      {
+        "url": "/blog/entry/63324",
+        "label": "Editorial"
+      }
+    ]
+  },
+  "1079": {
+    "error": "HTTP Error 403: Forbidden",
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "source": "https://codeforces.com/contest/1079",
+    "materials": [
+      {
+        "url": "/blog/entry/63324",
+        "label": "Editorial"
+      }
+    ]
+  },
+  "1080": {
+    "error": "HTTP Error 403: Forbidden",
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "source": "https://codeforces.com/contest/1080",
+    "materials": [
+      {
+        "url": "/blog/entry/63436",
+        "label": "Editorial"
+      }
+    ]
+  },
+  "1081": {
+    "error": "HTTP Error 403: Forbidden",
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "source": "https://codeforces.com/contest/1081",
+    "materials": [
+      {
+        "url": "/blog/entry/63888",
+        "label": "Editorial"
+      }
+    ]
+  },
+  "1082": {
+    "error": "HTTP Error 403: Forbidden",
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "source": "https://codeforces.com/contest/1082",
+    "materials": [
+      {
+        "url": "/blog/entry/63544",
+        "label": "Editorial"
+      }
+    ]
+  },
+  "1083": {
+    "error": "HTTP Error 403: Forbidden",
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "source": "https://codeforces.com/contest/1083",
+    "materials": [
+      {
+        "url": "/blog/entry/63753",
+        "label": "Editorial"
+      }
+    ]
+  },
+  "1084": {
+    "error": "HTTP Error 403: Forbidden",
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "source": "https://codeforces.com/contest/1084",
+    "materials": [
+      {
+        "url": "/blog/entry/63753",
+        "label": "Editorial"
+      }
+    ]
+  },
+  "1085": {
+    "error": "HTTP Error 403: Forbidden",
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "source": "https://codeforces.com/contest/1085",
+    "materials": [
+      {
+        "url": "/blog/entry/64078",
+        "label": "Editorial"
+      }
+    ]
+  },
+  "1086": {
+    "error": "HTTP Error 403: Forbidden",
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "source": "https://codeforces.com/contest/1086",
+    "materials": [
+      {
+        "url": "/blog/entry/64078",
+        "label": "Editorial"
+      }
+    ]
+  },
+  "1087": {
+    "error": "HTTP Error 403: Forbidden",
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "source": "https://codeforces.com/contest/1087",
+    "materials": [
+      {
+        "url": "/blog/entry/64078",
+        "label": "Editorial"
+      }
+    ]
+  },
+  "1088": {
+    "error": "HTTP Error 403: Forbidden",
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "source": "https://codeforces.com/contest/1088",
+    "materials": [
+      {
+        "url": "/blog/entry/63656",
+        "label": "Editorial"
+      }
+    ]
+  },
+  "1089": {
+    "error": "HTTP Error 403: Forbidden",
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M"
+    ],
+    "source": "https://codeforces.com/contest/1089"
+  },
+  "1090": {
+    "error": "HTTP Error 403: Forbidden",
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M"
+    ],
+    "source": "https://codeforces.com/contest/1090"
+  },
+  "1091": {
+    "error": "HTTP Error 403: Forbidden",
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "source": "https://codeforces.com/contest/1091",
+    "materials": [
+      {
+        "url": "/blog/entry/64196",
+        "label": "Editorial"
+      }
+    ]
+  },
+  "1092": {
+    "error": "HTTP Error 403: Forbidden",
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D1",
+      "D2",
+      "E",
+      "F"
+    ],
+    "source": "https://codeforces.com/contest/1092",
+    "materials": [
+      {
+        "url": "/blog/entry/63961",
+        "label": "Editorial"
+      }
+    ]
+  },
+  "1093": {
+    "error": "HTTP Error 403: Forbidden",
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "source": "https://codeforces.com/contest/1093",
+    "materials": [
+      {
+        "url": "/blog/entry/63877",
+        "label": "Editorial"
+      }
+    ]
+  },
+  "1094": {
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "1095": {
+    "error": "HTTP Error 403: Forbidden",
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "source": "https://codeforces.com/contest/1095",
+    "materials": [
+      {
+        "url": "/blog/entry/64130",
+        "label": "Editorial"
+      }
+    ]
+  },
+  "1096": {
+    "error": "HTTP Error 403: Forbidden",
+    "slots": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "source": "https://codeforces.com/contest/1096",
+    "materials": [
+      {
+        "url": "/blog/entry/64156",
+        "label": "Editorial"
+      }
+    ]
+  }
+}

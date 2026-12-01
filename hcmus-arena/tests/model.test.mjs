@@ -1,0 +1,8 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {MEMBERS,PROBLEMS,CONTESTS,newState,metrics,rank,problemUrl,contestUrl,dateKey} from './fixtures/data.js';
+test('member names and clean virtual rating baseline',()=>{assert.deepEqual(MEMBERS.map(m=>m.name),['Nhân','Hiếu','Đức']);assert.equal(rank(0),'Newbie');assert.equal(rank(1900),'Candidate Master');});
+test('fixture keys and real URL formats',()=>{assert.equal(new Set(PROBLEMS.map(p=>p.id)).size,PROBLEMS.length);for(const p of PROBLEMS){assert.ok(CONTESTS.some(c=>c.id===p.contestId));assert.match(problemUrl(p),/^https:\/\/codeforces\.com\/problemset\/problem\/\d+\/[A-Z]\d*$/);}assert.equal(contestUrl(CONTESTS.find(c=>c.id===1613)),'https://codeforces.com/contest/1613');});
+test('demo stats derive from unique tracked solves',()=>{const s=newState();for(const m of MEMBERS){const a=s.solves.filter(x=>x.member===m.id);assert.equal(new Set(a.map(x=>x.problem)).size,a.length);assert.equal(metrics(s,m.id).solved,a.length);assert.equal(metrics(s,m.id).difficulty,a.reduce((x,y)=>x+y.rating,0));}assert.equal(s.solves.length,22);});
+test('tracking excludes pre-start AC and handles unrated',()=>{const s=newState();const before=metrics(s,'nhan');s.solves.push({member:'nhan',problem:'outside',at:s.startedAt-1,rating:2000},{member:'nhan',problem:'unrated',at:s.startedAt,rating:null});assert.deepEqual(metrics(s,'nhan'),{solved:before.solved+1,difficulty:before.difficulty,rated:before.rated});});
+test('Vietnam day rollover',()=>{assert.equal(dateKey(Date.parse('2026-11-28T16:59:59Z')),'2026-11-28');assert.equal(dateKey(Date.parse('2026-11-28T17:00:00Z')),'2026-11-29');});

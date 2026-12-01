@@ -1,0 +1,38 @@
+{
+  "contests": [
+    {
+      "id": "cf:1613",
+      "source": "cf",
+      "cf_contest_id": 1613,
+      "name": "Educational Codeforces Round 119 (Rated for Div. 2)",
+      "kind": "CF",
+      "start_time": null,
+      "contest_year": 2021,
+      "duration_seconds": 7200,
+      "phase": "FINISHED",
+      "is_demo": true
+    }
+  ],
+  "problems": [
+    {
+      "id": "cf:1613:A",
+      "contest_id": "cf:1613",
+      "problem_index": "A",
+      "name": "Long Comparison",
+      "rating": 900,
+      "official_tags": ["math", "implementation"],
+      "solved_count": null,
+      "is_demo": true
+    },
+    {
+      "id": "cf:1613:C",
+      "contest_id": "cf:1613",
+      "problem_index": "C",
+      "name": "Poisoned Dagger",
+      "rating": 1400,
+      "official_tags": ["binary search"],
+      "solved_count": null,
+      "is_demo": true
+    }
+  ]
+}

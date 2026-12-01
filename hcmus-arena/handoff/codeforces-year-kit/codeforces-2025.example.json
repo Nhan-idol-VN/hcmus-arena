@@ -1,0 +1,90 @@
+{
+  "schema_version": "arena.cf-year.v2",
+  "year": 2025,
+  "dictionary_base_version": "1.1.0",
+  "catalog": {
+    "contests": [
+      {
+        "id": "cf:2094",
+        "source": "cf",
+        "cf_contest_id": 2094,
+        "name": "Codeforces Round 1017 (Div. 4)",
+        "kind": "ICPC",
+        "start_time": "2025-04-13T15:35:00+00:00",
+        "contest_year": 2025,
+        "duration_seconds": 8100,
+        "phase": "FINISHED",
+        "is_demo": false
+      }
+    ],
+    "problems": [
+      {
+        "id": "cf:2094:D",
+        "contest_id": "cf:2094",
+        "problem_index": "D",
+        "name": "Tung Tung Sahur",
+        "rating": 1100,
+        "official_tags": [
+          "greedy",
+          "strings",
+          "two pointers"
+        ],
+        "solved_count": 25355,
+        "is_demo": false
+      }
+    ],
+    "contest_problems": [
+      {
+        "contest_id": "cf:2094",
+        "problem_index": "D",
+        "problem_id": "cf:2094:D"
+      }
+    ]
+  },
+  "reviews": {
+    "cf:2094:D": {
+      "status": "reviewed",
+      "sources": [
+        "https://codeforces.com/blog/entry/141796"
+      ],
+      "assignments": [
+        {
+          "tag_id": "run_length_encoding",
+          "role": "primary",
+          "source_url": "https://codeforces.com/blog/entry/141796",
+          "reason": "Đối chiếu từng đoạn ký tự giống nhau trong hai chuỗi. Đoạn đích phải dài từ một đến hai lần đoạn nguồn.",
+          "method": "solution_review",
+          "evidence_locator": "D. Tung Tung Sahur"
+        },
+        {
+          "tag_id": "two_pointers",
+          "role": "supporting",
+          "source_url": "https://codeforces.com/blog/entry/141796",
+          "reason": "Đối chiếu từng đoạn ký tự giống nhau trong hai chuỗi. Đoạn đích phải dài từ một đến hai lần đoạn nguồn.",
+          "method": "solution_review",
+          "evidence_locator": "D. Tung Tung Sahur"
+        }
+      ]
+    }
+  },
+  "dictionary_additions": {
+    "groups": [],
+    "tags": [],
+    "sources": {}
+  },
+  "alias_evidence": [],
+  "skipped": [],
+  "provenance": {
+    "year_basis": "UTC",
+    "sources": [
+      "https://codeforces.com/api/contest.list?gym=false",
+      "https://codeforces.com/api/problemset.problems"
+    ]
+  },
+  "report": {
+    "status": "example",
+    "notes": [
+      "Reference example: one existing problem from the 2025 archive, not a complete year or a newly collected result."
+    ]
+  }
+}

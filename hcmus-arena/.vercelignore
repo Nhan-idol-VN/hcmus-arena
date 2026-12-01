@@ -1,0 +1,12 @@
+.env*
+.git/
+.vercel/
+node_modules/
+dist/
+supabase/
+tests/
+docs/
+AGENTS.md
+README.md
+scripts/sync.mjs
+scripts/generate-seed.mjs
