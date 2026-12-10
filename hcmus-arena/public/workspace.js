@@ -8,7 +8,9 @@ function authStorage() {
     catch { const memory=new Map();return {getItem:key=>memory.get(key),setItem:(key,value)=>memory.set(key,value),removeItem:key=>memory.delete(key)}; }
   }
 }
-export const client = CONFIG.mode === 'live' ? createClient(CONFIG, authStorage()) : null;
+// Demo never creates an auth client, so it cannot read or change the real session or team data.
+export const demoMode = CONFIG.mode !== 'live' || new URLSearchParams(location.search).has('demo');
+export const client = demoMode ? null : createClient(CONFIG, authStorage());
 let owner=client?.identity;
 if(client) {
   window.addEventListener('storage',event=>{

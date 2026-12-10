@@ -1,4 +1,4 @@
-import { client, openWorkspace } from './workspace.js';
+import { client, demoMode, openWorkspace } from './workspace.js';
 import { TEAM } from './data.js';
 
 const root = document.querySelector('#app');
@@ -8,7 +8,8 @@ function gate(message = '') {
     <form class="panel pad stack"><h1>${linked?'Team workspace':'Team sign-in'}</h1>
     ${linked?'':'<label class="field">Username<input required name="username" autocomplete="username" autofocus></label><label class="field">Password<input required type="password" name="password" autocomplete="current-password"></label>'}
     <p class="small" role="status"></p><button type="submit" class="btn primary">${linked?'Retry connection':'Sign in'}</button>
-    ${linked?'<button type="button" class="btn" id="change-user">Use another account</button>':''}</form></main>`;
+    ${linked?'<button type="button" class="btn" id="change-user">Use another account</button>':''}
+    <a class="btn" href="?demo">Explore demo</a><p class="small">No account needed. The demo cannot see or change team data.</p></form></main>`;
   root.querySelector('[role=status]').textContent=message;
   const form=root.querySelector('form');
   form.onsubmit=async event=>{
@@ -36,6 +37,6 @@ async function enter() {
     gate(err.status === 403 ? 'This account has no linked team slot.' : 'Could not load the team workspace. Check the connection and retry.');
   }
 }
-if (!client) root.textContent='Configure Supabase to open your team workspace.';
+if (demoMode) await (await import('./app.js')).startApp();
 else if (client.signedIn) await enter();
 else gate();
