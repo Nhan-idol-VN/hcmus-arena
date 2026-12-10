@@ -1,88 +1,86 @@
 # HCMUS-DoiTuongThuy rửa hận
 
-Web luyện Codeforces cho một đội ICPC ba người (Nhân, Hiếu, Đức): bốc bài theo đúng phần kiến thức đang yếu, bấm giờ, tự xác nhận AC từ Codeforces và cùng theo dõi tiến độ.
+A Codeforces training arena for a three-person ICPC team (Nhân, Hiếu, Đức). Members draw problems that target the techniques they are weak at, solve against a timer, have accepted submissions verified from Codeforces and follow each other's progress. Built with static JavaScript, Supabase and Vercel.
 
-*A training arena for a three-person ICPC team: topic-targeted problem picking, server-verified accepted submissions and shared progress, built on static JavaScript, Supabase and Vercel.*
+**[▶ Try the demo, no account needed](https://hcmus-arena-staging.vercel.app/?demo)** · [Team sign-in](https://hcmus-arena-staging.vercel.app)
 
-**[▶ Xem demo, không cần tài khoản](https://hcmus-arena-staging.vercel.app/?demo)** · [Trang đăng nhập của đội](https://hcmus-arena-staging.vercel.app)
+![Random problem draw showing official tags and technique labels](hcmus-arena/docs/screenshots/random.png)
 
-![Bốc bài ngẫu nhiên với tag chính thức và nhãn kỹ thuật](hcmus-arena/docs/screenshots/random.png)
+## The problem
 
-## Bài toán
+Codeforces tags are broad. Knowing that a problem is `dp` or `math` is not enough to pick practice for a specific technique, and each teammate's progress is scattered across separate accounts. This project addresses both with a problem catalog labelled by technique from its solutions, and a shared training workspace.
 
-Tag của Codeforces khá rộng: biết một bài thuộc `dp` hay `math` chưa đủ để chọn bài luyện đúng kỹ thuật. Tiến độ của từng người trong đội cũng nằm rải rác trên các tài khoản riêng. Dự án giải quyết hai việc đó bằng một kho bài được gắn nhãn kỹ thuật từ lời giải và một không gian luyện tập chung.
+## Features
 
-## Tính năng chính
+- **Random Problem:** filter by rating, year, solve status and tag, then draw. The timer is stored on the server, so it survives a page reload.
+- **Check AC:** the server verifies submissions against Codeforces. Problems solved directly on Codeforces, including ones outside the catalog, are recorded while a member has the site open.
+- **Problemset:** search and filter in three modes: knowledge area (**Topic**), specific technique (**Training**) and official Codeforces tag (**CF**).
+- **Team activity:** recent accepted submissions, notifications when a teammate solves a problem, personal bookmarks and daily statistics.
+- **Public demo:** visitors can browse all seven pages. Demo data is labelled, stays in the visitor's browser and never reads or writes team data.
 
-- **Random Problem**: lọc theo rating, năm, trạng thái và tag rồi bốc bài. Đồng hồ lưu trên server nên tải lại trang không mất.
-- **Check AC**: server đối chiếu submission trên Codeforces. AC làm trực tiếp trên Codeforces, kể cả bài ngoài kho, vẫn được ghi nhận khi có thành viên đang mở web.
-- **Problemset**: tìm kiếm và lọc theo ba chế độ: nhóm kiến thức (**Topic**), kỹ thuật cụ thể (**Training**), tag chính thức (**CF**).
-- **Hoạt động đội**: Recent AC, thông báo khi đồng đội giải được bài, bookmark cá nhân, thống kê theo ngày.
-- **Demo công khai**: khách xem được cả bảy trang. Dữ liệu demo nằm riêng trong trình duyệt và có ghi nhãn, không đọc hay ghi dữ liệu của đội.
+![Problemset with filters and two layers of tags](hcmus-arena/docs/screenshots/problemset.png)
 
-![Problemset với bộ lọc và hai lớp tag](hcmus-arena/docs/screenshots/problemset.png)
-
-## Con số
+## In numbers
 
 | | |
 |---|---|
-| Bài trong kho | **6.122** bài, 1.022 contest (2013–2014 và 2017–2025) |
-| Bài đã có nhãn kỹ thuật | **5.847** bài (khoảng 95%), 9.800 lượt gắn nhãn |
-| Từ điển chủ đề | 402 tag chia 14 nhóm, mỗi tag có định nghĩa và điểm cần phân biệt |
-| Database | 12 migration PostgreSQL |
-| Kiểm thử | 23 test Node và các bộ test trình duyệt bằng Playwright |
+| Problems in the catalog | **6,122** problems from 1,022 contests (2013–2014 and 2017–2025) |
+| Problems with technique labels | **5,847** (about 95%), 9,800 label assignments |
+| Topic dictionary | 402 tags in 14 groups, each with a definition and notes on telling it apart from similar tags |
+| Database | 12 PostgreSQL migrations |
+| Tests | 23 Node tests plus Playwright browser suites |
 
-## Thu thập và phân loại dữ liệu
+## Data collection and classification
 
 ```mermaid
 flowchart LR
-  API["Codeforces API<br/>contest, bài, rating, tag"] --> M["Metadata theo năm"]
-  E["Lời giải / editorial"] --> R["Đọc lời giải,<br/>chọn tag trong từ điển"]
+  API["Codeforces API<br/>contests, problems, ratings, tags"] --> M["Yearly metadata"]
+  E["Solutions / editorials"] --> R["Read the solution,<br/>pick dictionary tags"]
   D["dictionary.json"] --> R
   M --> R
-  R --> V["Kiểm tra tag, lý do, nguồn"]
-  R -- "chưa đủ bằng chứng" --> P["Không gắn nhãn,<br/>ghi lại để rà tiếp"]
-  V --> J["JSON tĩnh cho web<br/>và Postgres"]
+  R --> V["Validate tags,<br/>reasons and sources"]
+  R -- "not enough evidence" --> P["Left unlabelled,<br/>recorded for later review"]
+  V --> J["Static JSON for the web<br/>and Postgres"]
 ```
 
-**1. Metadata.** Danh sách contest, bài, rating và tag chính thức lấy từ Codeforces API. Script giãn cách và thử lại khi lỗi, gộp bài dùng chung giữa hai division (cùng tên, cùng giờ bắt đầu), và không xóa dữ liệu đã có chỉ vì một lần tải lỗi. → [collect_cf2025.py](hcmus-arena/scripts/collect_cf2025.py)
+**1. Metadata.** Contests, problems, ratings and official tags come from the Codeforces API. The collector spaces out and retries requests, merges problems shared between two divisions (same name, same start time) and never drops stored data just because one fetch failed. → [collect_cf2025.py](hcmus-arena/scripts/collect_cf2025.py)
 
-**2. Từ điển.** Nhãn chỉ được chọn từ [dictionary.json](dictionary.json). Tag mới phải kèm định nghĩa, nhóm và căn cứ, rồi mới được hợp nhất.
+**2. Dictionary.** Labels can only be chosen from [dictionary.json](dictionary.json). A new tag needs a definition, a group and supporting grounds before it is merged.
 
-**3. Phân loại theo lời giải.** Nhãn dựa trên cách lời giải thực sự dùng kỹ thuật, không suy từ tên bài, tag chính thức hay từ khóa đơn lẻ. Công việc được chia theo năm thành các gói giao cho AI agent, dùng chung một [bộ quy tắc](hcmus-arena/handoff/codeforces-year-kit/PROMPT.md) và [định dạng kết quả](hcmus-arena/handoff/codeforces-year-kit/OUTPUT.md). Mỗi nhãn có vai trò (`primary`, `supporting`, `alternative`), một lý do ngắn và đường dẫn nguồn.
+**3. Solution-based classification.** A label reflects how the solution actually uses a technique. It is not inferred from the problem name, official tags or a single keyword. The work is split by year into packages for AI agents, which share one [rule set](hcmus-arena/handoff/codeforces-year-kit/PROMPT.md) and one [output format](hcmus-arena/handoff/codeforces-year-kit/OUTPUT.md) (both in Vietnamese). Every label has a role (`primary`, `supporting` or `alternative`), a short reason and a source link.
 
-**4. Kiểm tra và nhập.** Script và test đối chiếu tag với từ điển, kiểm tra nguồn và lý do, ánh xạ bài dùng chung, và việc nhập vào PostgreSQL hai lần liên tiếp. Kho không lưu toàn văn lời giải.
+**4. Validation and import.** Scripts and tests check tags against the dictionary, check sources and reasons, check shared-problem mappings and import into PostgreSQL twice in a row. Full solution texts are not stored.
 
-Ví dụ với bài [2065G, Skibidus and Capping](https://codeforces.com/contest/2065/problem/G):
+Example: [2065G, Skibidus and Capping](https://codeforces.com/contest/2065/problem/G)
 
 | | |
 |---|---|
-| Tag của Codeforces | `combinatorics`, `math`, `number theory` |
-| Nhãn của dự án | **Prime Factorization** (chính), **Least Common Multiple** (phụ) |
-| Lý do | Phân loại hai số theo số lượng thừa số nguyên tố để đếm các cặp có bội chung nhỏ nhất là tích của hai số nguyên tố. |
-| Nguồn | [Editorial](https://codeforces.com/blog/entry/139178) |
+| Codeforces tags | `combinatorics`, `math`, `number theory` |
+| Project labels | **Prime Factorization** (primary), **Least Common Multiple** (supporting) |
+| Reason (translated) | Group the two numbers by how many prime factors they have, to count the pairs whose least common multiple is a product of two primes. |
+| Source | [Editorial](https://codeforces.com/blog/entry/139178) |
 
-Đường dẫn nguồn không phải lúc nào cũng trỏ thẳng tới editorial. Hơn một nửa số nhãn dẫn tới trang contest vì dữ liệu thu thập không kèm link blog. Chi tiết theo từng năm: [độ phủ dữ liệu](hcmus-arena/docs/CODEFORCES-2017-2019.md).
+A source link does not always point to the editorial itself. More than half of the assignments link to the contest page because the collected data carried no blog link. Per-year details: [data coverage](hcmus-arena/docs/CODEFORCES-2017-2019.md) (Vietnamese).
 
-## Điểm kỹ thuật đáng chú ý
+## Engineering highlights
 
-**Phân quyền nằm ở database.** Row Level Security giới hạn mỗi thành viên trong dữ liệu đội mình, thông báo và bookmark chỉ chủ nhân đọc được. Các thao tác ghi quan trọng đi qua hàm `SECURITY DEFINER` lấy danh tính từ JWT, không tin ID do trình duyệt gửi lên. Khách ẩn danh chỉ đọc được kho bài. → [migrations](hcmus-arena/supabase/migrations/)
+**Authorization lives in the database.** Row Level Security limits each member to their own team's data, and notifications and bookmarks are readable only by their owner. Important writes go through `SECURITY DEFINER` functions that take identity from the JWT rather than from any ID sent by the browser. Anonymous visitors can read only the problem catalog. → [migrations](hcmus-arena/supabase/migrations/)
 
-**Xác nhận AC không tin client.** Một serverless function tự gọi API Codeforces theo handle đã xác minh. Cả đội dùng chung một lease có cooldown 20 giây để không gọi dồn. Lần quét lỗi hoặc thiếu trang thì giữ nguyên trạng thái cũ, quét lại không tạo AC hay thông báo trùng. → [check-ac.mjs](hcmus-arena/api/check-ac.mjs)
+**Accepted submissions are not trusted from the client.** A serverless function calls the Codeforces API itself, using a verified handle. The team shares one lease with a 20-second cooldown to avoid hammering the API. A failed or incomplete scan leaves the previous state untouched, and rescanning creates no duplicate solves or notifications. → [check-ac.mjs](hcmus-arena/api/check-ac.mjs)
 
-**Không framework, không thư viện chạy ở frontend.** Giao diện viết bằng ES module thuần. Phần phiên đăng nhập tự cài đặt: làm mới token, khóa giữa các tab bằng Web Locks, đăng xuất đồng bộ, giữ phiên khi mạng lỗi tạm thời. → [auth.js](hcmus-arena/public/auth.js)
+**No framework and no runtime libraries in the frontend.** The UI is written as plain ES modules. Session handling is implemented in the project: token refresh, cross-tab locking with Web Locks, synchronized sign-out and keeping the session through temporary network failures. → [auth.js](hcmus-arena/public/auth.js)
 
-**Test chạy trên PostgreSQL thật, không mock database.** PGlite chạy migrations ngay trong test để kiểm tra RLS, tranh chấp khi bắt đầu, hủy, chấp nhận phiên giải và việc nhập lại kho bài nhiều lần. → [tests](hcmus-arena/tests/)
+**Database tests run on real PostgreSQL, not mocks.** PGlite applies the migrations inside the test run to check access rules, races between starting, cancelling and accepting an attempt, and repeated catalog imports. → [tests](hcmus-arena/tests/)
 
-**Tải trang theo từng phần.** Menu hiện ngay sau khi đăng nhập, kho bài, Recent AC và dữ liệu đội tải độc lập. Một lần đo trên bản 2.540 bài: đăng nhập giảm từ 5,18 xuống 2,28 giây, mở lại từ 3,25 xuống 1,11 giây. → [ghi chép](hcmus-arena/docs/IMPLEMENTATION.md#live-page-startup)
+**Pages load in independent parts.** Navigation appears right after sign-in, while the catalog, recent submissions and team data load separately. In one measurement on a 2,540-problem build, sign-in dropped from 5.18 to 2.28 seconds and reopening from 3.25 to 1.11 seconds. → [notes](hcmus-arena/docs/IMPLEMENTATION.md#live-page-startup)
 
-## Kiến trúc
+## Architecture
 
 ```mermaid
 flowchart LR
-  B["Trình duyệt<br/>ES modules, JSON kho bài"]
+  B["Browser<br/>ES modules, catalog JSON"]
   subgraph Vercel
-    S["File tĩnh"]
+    S["Static files"]
     F["/api/check-ac"]
   end
   subgraph Supabase
@@ -91,24 +89,24 @@ flowchart LR
   end
   CF["Codeforces API"]
   S --> B
-  B -- đăng nhập --> A
+  B -- sign in --> A
   B -- "JWT + publishable key" --> D
-  B -- yêu cầu kiểm tra AC --> F
-  F -- "secret key chỉ ở server" --> D
+  B -- request AC check --> F
+  F -- "secret key, server only" --> D
   F --> CF
 ```
 
-## Giới hạn hiện tại
+## Current limitations
 
-- Web phục vụ đúng một đội ba người. Tài khoản do người vận hành tạo, chưa có đăng ký tự phục vụ.
-- Virtual Contest mới là bấm giờ luyện tập, chưa tính virtual rating từ bảng điểm chính thức.
-- Đồng bộ Codeforces chạy khi có người đang mở web, chưa có cron nền.
-- 275 bài (thuộc năm 2025) đang chờ đọc lời giải để gắn nhãn.
-- Độ chính xác của nhãn chưa được đo trên một tập gán tay độc lập.
+- The site serves exactly one three-person team. An operator creates the accounts; there is no self-service registration.
+- Virtual Contest is a practice timer only. It does not compute a virtual rating from official standings.
+- Codeforces sync runs while someone has the site open; there is no background cron job.
+- 275 problems from 2025 are still waiting for their solutions to be read and labelled.
+- Label accuracy has not been measured against an independent hand-labelled set.
 
-## Chạy trên máy
+## Run locally
 
-Cần Node.js 22.9 trở lên.
+Requires Node.js 22.9 or later.
 
 ```sh
 cd hcmus-arena
@@ -117,16 +115,16 @@ npm run dev        # http://127.0.0.1:3000
 npm test
 ```
 
-Bản clone mới chạy ở chế độ demo, không cần cấu hình gì. Để chạy với Supabase, sao chép `.env.example` thành `.env` rồi đặt `ARENA_MODE=live`, `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY` (thêm `SUPABASE_SECRET_KEY` cho tác vụ phía server). `npm run build` tạo `dist/`. [Hướng dẫn cấu hình và vận hành](hcmus-arena/README.md)
+A fresh clone runs in demo mode with no configuration. To run against Supabase, copy `.env.example` to `.env` and set `ARENA_MODE=live`, `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY` (add `SUPABASE_SECRET_KEY` for server-side tasks). `npm run build` writes `dist/`. [Setup and operations guide](hcmus-arena/README.md) (Vietnamese)
 
-## Cấu trúc thư mục
+## Repository layout
 
-| Vị trí | Nội dung |
+| Path | Contents |
 |---|---|
-| `hcmus-arena/public/` | Giao diện và danh mục bài dùng trên trình duyệt |
-| `hcmus-arena/api/` | API kiểm tra AC |
-| `hcmus-arena/supabase/` | Schema, migrations, chính sách RLS, seed |
-| `hcmus-arena/data/`, `dictionary.json` | Dữ liệu theo năm và từ điển chủ đề, kỹ thuật |
-| `hcmus-arena/scripts/`, `hcmus-arena/tests/` | Build, đồng bộ, nhập dữ liệu, kiểm thử |
+| `hcmus-arena/public/` | UI and the problem catalog used in the browser |
+| `hcmus-arena/api/` | AC verification API |
+| `hcmus-arena/supabase/` | Schema, migrations, RLS policies, seed |
+| `hcmus-arena/data/`, `dictionary.json` | Yearly datasets and the topic and technique dictionary |
+| `hcmus-arena/scripts/`, `hcmus-arena/tests/` | Build, sync, data import and tests |
 
-Tài liệu thêm: [kiến trúc và nghiệp vụ](hcmus-arena/docs/IMPLEMENTATION.md) · [độ phủ dữ liệu theo năm](hcmus-arena/docs/CODEFORCES-2017-2019.md) · [báo cáo dữ liệu 2025](hcmus-arena/docs/CODEFORCES-2025.md)
+More documentation: [architecture and behaviour](hcmus-arena/docs/IMPLEMENTATION.md) · [data coverage by year](hcmus-arena/docs/CODEFORCES-2017-2019.md) (Vietnamese) · [2025 data report](hcmus-arena/docs/CODEFORCES-2025.md) (Vietnamese)
