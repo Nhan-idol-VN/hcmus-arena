@@ -1,44 +1,101 @@
 # HCMUS-DoiTuongThuy rửa hận
 
-Web luyện Codeforces của đội Nhân, Hiếu và Đức. Thành viên bốc bài theo phần kiến thức muốn cải thiện, theo dõi thời gian giải và xem lượt AC gần đây của cả đội. [Mở web](https://hcmus-arena-staging.vercel.app)
+Web luyện Codeforces cho một đội ICPC ba người (Nhân, Hiếu, Đức): bốc bài theo đúng phần kiến thức đang yếu, bấm giờ, tự xác nhận AC từ Codeforces và cùng theo dõi tiến độ.
 
-## Luyện tập
+*A training arena for a three-person ICPC team: topic-targeted problem picking, server-verified accepted submissions and shared progress, built on static JavaScript, Supabase and Vercel.*
 
-- **Random Problem** cho phép bốc bài ngay hoặc mở **Constraints** để chọn năm, khoảng rating, trạng thái và tag. Đồng hồ bắt đầu khi chọn bài. Trong phiên, bạn có thể hiện tag, hủy bài hoặc bấm **Check AC**.
-- **Problemset** có 6.122 mã bài trong bản phát hành gồm các năm 2013–2014 và 2017–2025. **Topic** lọc theo nhóm kiến thức, **Training** theo kỹ thuật đã gắn nhãn từ lời giải, **CF** theo tag chính thức của Codeforces.
-- **Recent AC** ghi nhận lượt nộp thành công kể từ khi web bắt đầu theo dõi từng thành viên, kể cả bài làm trực tiếp trên Codeforces. Với bài làm trong phiên Random, web hiển thị được thời gian từ lúc bốc bài đến khi AC.
+**[▶ Xem demo, không cần tài khoản](https://hcmus-arena-staging.vercel.app/?demo)** · [Trang đăng nhập của đội](https://hcmus-arena-staging.vercel.app)
+
+![Bốc bài ngẫu nhiên với tag chính thức và nhãn kỹ thuật](hcmus-arena/docs/screenshots/random.png)
+
+## Bài toán
+
+Tag của Codeforces khá rộng: biết một bài thuộc `dp` hay `math` chưa đủ để chọn bài luyện đúng kỹ thuật. Tiến độ của từng người trong đội cũng nằm rải rác trên các tài khoản riêng. Dự án giải quyết hai việc đó bằng một kho bài được gắn nhãn kỹ thuật từ lời giải và một không gian luyện tập chung.
+
+## Tính năng chính
+
+- **Random Problem**: lọc theo rating, năm, trạng thái và tag rồi bốc bài. Đồng hồ lưu trên server nên tải lại trang không mất.
+- **Check AC**: server đối chiếu submission trên Codeforces. AC làm trực tiếp trên Codeforces, kể cả bài ngoài kho, vẫn được ghi nhận khi có thành viên đang mở web.
+- **Problemset**: tìm kiếm và lọc theo ba chế độ: nhóm kiến thức (**Topic**), kỹ thuật cụ thể (**Training**), tag chính thức (**CF**).
+- **Hoạt động đội**: Recent AC, thông báo khi đồng đội giải được bài, bookmark cá nhân, thống kê theo ngày.
+- **Demo công khai**: khách xem được cả bảy trang. Dữ liệu demo nằm riêng trong trình duyệt và có ghi nhãn, không đọc hay ghi dữ liệu của đội.
+
+![Problemset với bộ lọc và hai lớp tag](hcmus-arena/docs/screenshots/problemset.png)
+
+## Con số
+
+| | |
+|---|---|
+| Bài trong kho | **6.122** bài, 1.022 contest (2013–2014 và 2017–2025) |
+| Bài đã có nhãn kỹ thuật | **5.847** bài (khoảng 95%), 9.800 lượt gắn nhãn |
+| Từ điển chủ đề | 402 tag chia 14 nhóm, mỗi tag có định nghĩa và điểm cần phân biệt |
+| Database | 12 migration PostgreSQL |
+| Kiểm thử | 23 test Node và các bộ test trình duyệt bằng Playwright |
+
+## Điểm kỹ thuật đáng chú ý
+
+**Phân quyền nằm ở database.** Row Level Security giới hạn mỗi thành viên trong dữ liệu đội mình, thông báo và bookmark chỉ chủ nhân đọc được. Các thao tác ghi quan trọng đi qua hàm `SECURITY DEFINER` lấy danh tính từ JWT, không tin ID do trình duyệt gửi lên. Khách ẩn danh chỉ đọc được kho bài. → [migrations](hcmus-arena/supabase/migrations/)
+
+**Xác nhận AC không tin client.** Một serverless function tự gọi API Codeforces theo handle đã xác minh. Cả đội dùng chung một lease có cooldown 20 giây để không gọi dồn. Lần quét lỗi hoặc thiếu trang thì giữ nguyên trạng thái cũ, quét lại không tạo AC hay thông báo trùng. → [check-ac.mjs](hcmus-arena/api/check-ac.mjs)
+
+**Không framework, không thư viện chạy ở frontend.** Giao diện viết bằng ES module thuần. Phần phiên đăng nhập tự cài đặt: làm mới token, khóa giữa các tab bằng Web Locks, đăng xuất đồng bộ, giữ phiên khi mạng lỗi tạm thời. → [auth.js](hcmus-arena/public/auth.js)
+
+**Nhãn nào cũng truy được nguồn.** Quy trình gắn nhãn yêu cầu đọc lời giải, không suy đoán từ tên bài hay từ khóa đơn lẻ. Mỗi nhãn kèm lý do ngắn và đường dẫn. Kho không lưu toàn văn editorial. Bài chưa đủ bằng chứng thì để trống nhãn. → [quy ước dữ liệu](hcmus-arena/docs/DATA-HANDOFF.md)
+
+**Test chạy trên PostgreSQL thật, không mock database.** PGlite chạy migrations ngay trong test để kiểm tra RLS, tranh chấp khi bắt đầu, hủy, chấp nhận phiên giải và việc nhập lại kho bài nhiều lần. → [tests](hcmus-arena/tests/)
+
+**Tải trang theo từng phần.** Menu hiện ngay sau khi đăng nhập, kho bài, Recent AC và dữ liệu đội tải độc lập. Một lần đo trên bản 2.540 bài: đăng nhập giảm từ 5,18 xuống 2,28 giây, mở lại từ 3,25 xuống 1,11 giây. → [ghi chép](hcmus-arena/docs/IMPLEMENTATION.md#live-page-startup)
+
+## Kiến trúc
+
+```mermaid
+flowchart LR
+  B["Trình duyệt<br/>ES modules, JSON kho bài"]
+  subgraph Vercel
+    S["File tĩnh"]
+    F["/api/check-ac"]
+  end
+  subgraph Supabase
+    A["Auth"]
+    D[("Postgres<br/>RLS + RPC")]
+  end
+  CF["Codeforces API"]
+  S --> B
+  B -- đăng nhập --> A
+  B -- "JWT + publishable key" --> D
+  B -- yêu cầu kiểm tra AC --> F
+  F -- "secret key chỉ ở server" --> D
+  F --> CF
+```
+
+## Giới hạn hiện tại
+
+- Web phục vụ đúng một đội ba người. Tài khoản do người vận hành tạo, chưa có đăng ký tự phục vụ.
+- Virtual Contest mới là bấm giờ luyện tập, chưa tính virtual rating từ bảng điểm chính thức.
+- Đồng bộ Codeforces chạy khi có người đang mở web, chưa có cron nền.
+- 275 bài (thuộc năm 2025) đang chờ đọc lời giải để gắn nhãn.
 
 ## Chạy trên máy
 
-Dùng Node.js 22.9 trở lên và npm. Từ thư mục vừa clone, chạy
+Cần Node.js 22.9 trở lên.
 
 ```sh
 cd hcmus-arena
 npm ci
-npm run dev
-```
-
-Mở [localhost:3000](http://127.0.0.1:3000). Bản clone mới chạy ở chế độ demo. Để chạy với Supabase, sao chép `.env.example` thành `.env` trong thư mục `hcmus-arena`, đặt `ARENA_MODE=live` và điền `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY`. Các tác vụ phía máy chủ như kiểm tra AC cần thêm `SUPABASE_SECRET_KEY`. [Hướng dẫn cấu hình và vận hành](hcmus-arena/README.md)
-
-## Kiểm thử và build
-
-Chạy trong thư mục `hcmus-arena`. Bộ test dùng PostgreSQL cục bộ qua PGlite để kiểm tra migrations, phân quyền và khả năng nhập lại kho bài.
-
-```sh
+npm run dev        # http://127.0.0.1:3000
 npm test
-npm run build
-npm run preview
 ```
 
-`npm run preview` phục vụ thư mục `dist/` trên cổng 3000. Dừng dev server trước nếu đang dùng cổng đó. Khi triển khai từ Git lên Vercel, chọn **Root Directory** là `hcmus-arena`; lệnh build và thư mục đầu ra đã có trong `vercel.json`.
+Bản clone mới chạy ở chế độ demo, không cần cấu hình gì. Để chạy với Supabase, sao chép `.env.example` thành `.env` rồi đặt `ARENA_MODE=live`, `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY` (thêm `SUPABASE_SECRET_KEY` cho tác vụ phía server). `npm run build` tạo `dist/`. [Hướng dẫn cấu hình và vận hành](hcmus-arena/README.md)
 
-## Cùng phát triển
+## Cấu trúc thư mục
 
 | Vị trí | Nội dung |
 |---|---|
-| `hcmus-arena/public/` | Giao diện Metallic Edition và danh mục bài dùng trên trình duyệt |
-| `hcmus-arena/api/`, `hcmus-arena/supabase/` | API kiểm tra AC, schema, migrations, chính sách RLS và seed |
-| `hcmus-arena/data/`, `dictionary.json` | Dữ liệu đã nhập theo năm và từ điển chủ đề, kỹ thuật |
-| `hcmus-arena/scripts/`, `hcmus-arena/tests/` | Công cụ build, đồng bộ, nhập dữ liệu và kiểm thử |
+| `hcmus-arena/public/` | Giao diện và danh mục bài dùng trên trình duyệt |
+| `hcmus-arena/api/` | API kiểm tra AC |
+| `hcmus-arena/supabase/` | Schema, migrations, chính sách RLS, seed |
+| `hcmus-arena/data/`, `dictionary.json` | Dữ liệu theo năm và từ điển chủ đề, kỹ thuật |
+| `hcmus-arena/scripts/`, `hcmus-arena/tests/` | Build, đồng bộ, nhập dữ liệu, kiểm thử |
 
-Khi bổ sung một năm, giao cho người rà soát bộ mẫu trong `handoff/codeforces-year-kit/` của ứng dụng. Kết quả bàn giao là một file `codeforces-YYYY.json` gồm danh mục bài, nhãn luyện tập, nguồn editorial và lý do gắn nhãn. [Quy ước dữ liệu](hcmus-arena/docs/DATA-HANDOFF.md) · [Độ phủ theo năm](hcmus-arena/docs/CODEFORCES-2017-2019.md) · [Kiến trúc và nghiệp vụ](hcmus-arena/docs/IMPLEMENTATION.md)
+Tài liệu thêm: [kiến trúc và nghiệp vụ](hcmus-arena/docs/IMPLEMENTATION.md) · [độ phủ dữ liệu theo năm](hcmus-arena/docs/CODEFORCES-2017-2019.md) · [báo cáo dữ liệu 2025](hcmus-arena/docs/CODEFORCES-2025.md)
