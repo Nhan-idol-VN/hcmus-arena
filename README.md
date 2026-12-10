@@ -32,6 +32,38 @@ Tag của Codeforces khá rộng: biết một bài thuộc `dp` hay `math` chư
 | Database | 12 migration PostgreSQL |
 | Kiểm thử | 23 test Node và các bộ test trình duyệt bằng Playwright |
 
+## Thu thập và phân loại dữ liệu
+
+```mermaid
+flowchart LR
+  API["Codeforces API<br/>contest, bài, rating, tag"] --> M["Metadata theo năm"]
+  E["Lời giải / editorial"] --> R["Đọc lời giải,<br/>chọn tag trong từ điển"]
+  D["dictionary.json"] --> R
+  M --> R
+  R --> V["Kiểm tra tag, lý do, nguồn"]
+  R -- "chưa đủ bằng chứng" --> P["Không gắn nhãn,<br/>ghi lại để rà tiếp"]
+  V --> J["JSON tĩnh cho web<br/>và Postgres"]
+```
+
+**1. Metadata.** Danh sách contest, bài, rating và tag chính thức lấy từ Codeforces API. Script giãn cách và thử lại khi lỗi, gộp bài dùng chung giữa hai division (cùng tên, cùng giờ bắt đầu), và không xóa dữ liệu đã có chỉ vì một lần tải lỗi. → [collect_cf2025.py](hcmus-arena/scripts/collect_cf2025.py)
+
+**2. Từ điển.** Nhãn chỉ được chọn từ [dictionary.json](dictionary.json). Tag mới phải kèm định nghĩa, nhóm và căn cứ, rồi mới được hợp nhất.
+
+**3. Phân loại theo lời giải.** Nhãn dựa trên cách lời giải thực sự dùng kỹ thuật, không suy từ tên bài, tag chính thức hay từ khóa đơn lẻ. Công việc được chia theo năm thành các gói giao cho AI agent, dùng chung một [bộ quy tắc](hcmus-arena/handoff/codeforces-year-kit/PROMPT.md) và [định dạng kết quả](hcmus-arena/handoff/codeforces-year-kit/OUTPUT.md). Mỗi nhãn có vai trò (`primary`, `supporting`, `alternative`), một lý do ngắn và đường dẫn nguồn.
+
+**4. Kiểm tra và nhập.** Script và test đối chiếu tag với từ điển, kiểm tra nguồn và lý do, ánh xạ bài dùng chung, và việc nhập vào PostgreSQL hai lần liên tiếp. Kho không lưu toàn văn lời giải.
+
+Ví dụ với bài [2065G, Skibidus and Capping](https://codeforces.com/contest/2065/problem/G):
+
+| | |
+|---|---|
+| Tag của Codeforces | `combinatorics`, `math`, `number theory` |
+| Nhãn của dự án | **Prime Factorization** (chính), **Least Common Multiple** (phụ) |
+| Lý do | Phân loại hai số theo số lượng thừa số nguyên tố để đếm các cặp có bội chung nhỏ nhất là tích của hai số nguyên tố. |
+| Nguồn | [Editorial](https://codeforces.com/blog/entry/139178) |
+
+Đường dẫn nguồn không phải lúc nào cũng trỏ thẳng tới editorial. Hơn một nửa số nhãn dẫn tới trang contest vì dữ liệu thu thập không kèm link blog. Chi tiết theo từng năm: [độ phủ dữ liệu](hcmus-arena/docs/CODEFORCES-2017-2019.md).
+
 ## Điểm kỹ thuật đáng chú ý
 
 **Phân quyền nằm ở database.** Row Level Security giới hạn mỗi thành viên trong dữ liệu đội mình, thông báo và bookmark chỉ chủ nhân đọc được. Các thao tác ghi quan trọng đi qua hàm `SECURITY DEFINER` lấy danh tính từ JWT, không tin ID do trình duyệt gửi lên. Khách ẩn danh chỉ đọc được kho bài. → [migrations](hcmus-arena/supabase/migrations/)
@@ -39,8 +71,6 @@ Tag của Codeforces khá rộng: biết một bài thuộc `dp` hay `math` chư
 **Xác nhận AC không tin client.** Một serverless function tự gọi API Codeforces theo handle đã xác minh. Cả đội dùng chung một lease có cooldown 20 giây để không gọi dồn. Lần quét lỗi hoặc thiếu trang thì giữ nguyên trạng thái cũ, quét lại không tạo AC hay thông báo trùng. → [check-ac.mjs](hcmus-arena/api/check-ac.mjs)
 
 **Không framework, không thư viện chạy ở frontend.** Giao diện viết bằng ES module thuần. Phần phiên đăng nhập tự cài đặt: làm mới token, khóa giữa các tab bằng Web Locks, đăng xuất đồng bộ, giữ phiên khi mạng lỗi tạm thời. → [auth.js](hcmus-arena/public/auth.js)
-
-**Nhãn nào cũng truy được nguồn.** Quy trình gắn nhãn yêu cầu đọc lời giải, không suy đoán từ tên bài hay từ khóa đơn lẻ. Mỗi nhãn kèm lý do ngắn và đường dẫn. Kho không lưu toàn văn editorial. Bài chưa đủ bằng chứng thì để trống nhãn. → [quy ước dữ liệu](hcmus-arena/docs/DATA-HANDOFF.md)
 
 **Test chạy trên PostgreSQL thật, không mock database.** PGlite chạy migrations ngay trong test để kiểm tra RLS, tranh chấp khi bắt đầu, hủy, chấp nhận phiên giải và việc nhập lại kho bài nhiều lần. → [tests](hcmus-arena/tests/)
 
@@ -74,6 +104,7 @@ flowchart LR
 - Virtual Contest mới là bấm giờ luyện tập, chưa tính virtual rating từ bảng điểm chính thức.
 - Đồng bộ Codeforces chạy khi có người đang mở web, chưa có cron nền.
 - 275 bài (thuộc năm 2025) đang chờ đọc lời giải để gắn nhãn.
+- Độ chính xác của nhãn chưa được đo trên một tập gán tay độc lập.
 
 ## Chạy trên máy
 
